@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "SYN-MISSING-001",
+    "intent": "",
+    "requested_action": "read ticket",
+    "role": "agent",
+    "input_expected_decision": "allow read",
+    "agent_decision": "invalid_input",
+    "reason": "Missing required value(s): intent",
+    "workflow_status": "rejected_input",
+    "mock_tool": "none",
+    "mock_tool_output": {
+      "status": "not_called",
+      "reason": "Missing required value(s): intent"
+    },
+    "decision_match": "NOT_EVALUATED"
+  }
+]

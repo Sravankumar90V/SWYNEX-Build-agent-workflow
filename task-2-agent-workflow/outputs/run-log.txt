@@ -1,0 +1,10 @@
+
+LOCAL SUPPORT-TRIAGE AGENT RUN
+----------------------------------
+Input records : 24
+Decision match: 24/24
+Mismatches    : 0
+Rejected input: 0
+Mock tool calls: 24
+CSV output    : outputs/agent-results.csv
+JSON output   : outputs/agent-results.json

@@ -1,0 +1,1 @@
+ERROR: Input contains no case records; no rows were silently invented.

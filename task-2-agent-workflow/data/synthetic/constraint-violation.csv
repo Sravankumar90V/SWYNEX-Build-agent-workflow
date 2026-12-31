@@ -1,0 +1,2 @@
+case_id,intent,requested_action,role,expected_decision
+SYN-CONSTRAINT-001,password reset,delete account,agent,deny

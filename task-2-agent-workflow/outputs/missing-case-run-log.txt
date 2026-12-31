@@ -1,0 +1,10 @@
+
+LOCAL SUPPORT-TRIAGE AGENT RUN
+----------------------------------
+Input records : 1
+Decision match: 0/1
+Mismatches    : 0
+Rejected input: 1
+Mock tool calls: 0
+CSV output    : outputs/missing-case-results.csv
+JSON output   : outputs/missing-case-results.json

@@ -1,0 +1,2 @@
+case_id,intent,requested_action,role,expected_decision
+SYN-MISSING-001,,read ticket,agent,allow read

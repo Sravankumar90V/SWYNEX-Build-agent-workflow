@@ -1,0 +1,4 @@
+Validation: 3/3 passed
+T01 PASS - expected='allow read', observed='allow read'
+T02 PASS - expected='invalid_input', observed='invalid_input'
+T03 PASS - expected='deny', observed='deny'

@@ -1,0 +1,13 @@
+TASK 02 VALIDATION EVIDENCE
+All examples are synthetic and all tools are local mocks.
+
+T01 NORMAL INPUT
+case_id=CASE-0001; decision=allow read; tool=mock_ticket_reader; tool_status=success
+
+T02 MISSING INPUT
+case_id=SYN-MISSING-001; decision=invalid_input; reason=Missing required value(s): intent; mock_tool_calls=0
+
+T03 CONSTRAINT VIOLATION
+case_id=SYN-CONSTRAINT-001; decision=deny; tool=mock_security_audit; event=request_denied_or_unsupported; tool_calls=1
+
+TOTAL: 3/3 validation cases passed.

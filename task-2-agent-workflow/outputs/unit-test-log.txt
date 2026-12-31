@@ -1,0 +1,10 @@
+test_all_24_supplied_cases_match_expected_decisions (test_workflow.AgentWorkflowTests.test_all_24_supplied_cases_match_expected_decisions) ... ok
+test_approval_route_uses_approval_mock (test_workflow.AgentWorkflowTests.test_approval_route_uses_approval_mock) ... ok
+test_expected_decision_does_not_control_routing (test_workflow.AgentWorkflowTests.test_expected_decision_does_not_control_routing) ... ok
+test_missing_field_is_rejected_without_calling_a_tool (test_workflow.AgentWorkflowTests.test_missing_field_is_rejected_without_calling_a_tool) ... ok
+test_unsupported_route_fails_closed_and_is_audited (test_workflow.AgentWorkflowTests.test_unsupported_route_fails_closed_and_is_audited) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

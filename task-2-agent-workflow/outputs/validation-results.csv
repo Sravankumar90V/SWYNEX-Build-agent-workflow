@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,case_id=CASE-0001; decision=allow read; tool=mock_ticket_reader; tool_status=success
+T02,Missing or empty input,invalid_input,invalid_input,PASS,case_id=SYN-MISSING-001; decision=invalid_input; reason=Missing required value(s): intent; mock_tool_calls=0
+T03,Constraint violation: unsupported intent/action pair,deny,deny,PASS,case_id=SYN-CONSTRAINT-001; decision=deny; tool=mock_security_audit; event=request_denied_or_unsupported; tool_calls=1
